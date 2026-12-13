@@ -1,35 +1,89 @@
-## Hi there 👋 , I Am Mohamed Aqeel ! 😇
+# Hi, I'm Mohamed Aqeel 👋
 
+🎓 Computer Science Undergraduate | Aspiring DevOps & Cloud Engineer
 
-## 🚀 About Me
-- 🎓 I'm an undergraduate student at The **University Of Jaffna** , pursuing a degree in **Computer Science** 👨‍🎓
-- 💡 Interested in **AI, Machine Learning, and Cybersecurity**.
-- 🌱 Currently learning **Java, Python, and Web Development**
-- 🛠 Love solving coding challenges and building side projects.
+I'm a Computer Science student passionate about Software Engineering, Cloud Computing, DevOps, Automation and Artificial Intelligence.
 
-## 🛠 Tech Stack
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+I enjoy building applications, exploring new technologies and strengthening my technical knowledge through hands-on projects.
 
-## 📂 Current Projects
-- Practicing algorithms on HackerRank.
-- Exploring GitHub Actions automation.
+## 💻 Technical Skills
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MhdAqeel&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MhdAqeel&layout=compact&theme=radical)
-![GitHub Streak](https://streak-stats.demolab.com?user=MhdAqeel&theme=radical&date_format=j%20M%5B%20Y%5D)
+### Programming Languages
+- Java
+- Python
+- JavaScript
+- TypeScript
 
+### Frontend Development
+- HTML
+- CSS
+- React
 
-## 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-aqeel-7780b7323?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/mohamedaqeel1130)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/mohamed.aqeel.129357)
+### Backend Development
+- Node.js
+- Express.js
+- REST APIs
 
+### Databases
+- SQL
+- SQLite
+- MongoDB
 
+### DevOps & Development Tools
+- Git & GitHub
+- Docker
+- GitHub Actions
+- Linux / Ubuntu
+- Windows Subsystem for Linux (WSL2)
+- VS Code
+- Postman
+- Jupyter Notebook
 
+### Computer Science Fundamentals
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms
+- Database Design
+- Machine Learning Fundamentals
+
+## 🚀 Currently Learning
+
+- Linux Administration and Bash Scripting
+- Docker and Containerization
+- CI/CD with GitHub Actions
+- Microsoft Azure
+- Infrastructure as Code (Terraform)
+- Kubernetes
+- Cloud-Native Technologies
+
+## 📌 Featured Projects
+
+### 🤖 AI-Powered Credibility Checker
+An AI-powered application designed to evaluate the credibility of information.
+
+[View Repository](https://github.com/MhdAqeel/credibility-checker)
+
+### 🧠 Model for Edge Computing
+Exploring machine learning applications for edge computing.
+
+[View Repository](https://github.com/MhdAqeel/model-for-edge-computing)
+
+### 🌐 Personal Portfolio
+A personal portfolio website showcasing my work and technical journey.
+
+[View Repository](https://github.com/MhdAqeel/my-portfolio)
+
+## 🎯 My Goals
+
+- Strengthen my software engineering fundamentals.
+- Build reliable and scalable applications.
+- Develop practical DevOps and CI/CD skills.
+- Gain hands-on experience with cloud infrastructure.
+- Learn infrastructure automation and container orchestration.
+
+## 🤝 Connect With Me
+
+- GitHub: [@MhdAqeel](https://github.com/MhdAqeel)
+
+---
+
+⭐ Always learning, building and improving!
