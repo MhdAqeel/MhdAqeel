@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/devops-banner.jpeg" width="100%" alt="Mohamed Aqeel - Aspiring DevOps and Cloud Engineer">
+</p>
+
 # Hi there 👋, I'm Mohamed Aqeel!
 
 🎓 Computer Science Undergraduate at the **University of Jaffna**  
